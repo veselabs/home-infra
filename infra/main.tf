@@ -1,6 +1,6 @@
 resource "tailscale_tailnet_key" "pve" {
-  description         = "Homelab PVE"
-  tags                = ["tag:homelab-pve"]
+  description         = "Home PVE"
+  tags                = ["tag:home-pve"]
   reusable            = true
   ephemeral           = false
   preauthorized       = true
@@ -10,13 +10,13 @@ resource "tailscale_tailnet_key" "pve" {
 
 resource "onepassword_item" "pve_tailnet_key" {
   vault    = var.op_vault
-  title    = "Homelab PVE Tailnet Key"
+  title    = "Home PVE Tailnet Key"
   password = tailscale_tailnet_key.pve.key
 }
 
 resource "onepassword_item" "grafana_admin_user" {
   vault    = var.op_vault
-  title    = "Homelab Grafana Admin User"
+  title    = "Home Grafana Admin User"
   category = "login"
   username = "admin"
   password_recipe {}

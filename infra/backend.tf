@@ -1,7 +1,7 @@
 terraform {
   backend "s3" {
     bucket                      = "veselabs-terraform-state"
-    key                         = "homelab/terraform.tfstate"
+    key                         = "home/terraform.tfstate"
     region                      = "auto"
     skip_credentials_validation = true
     skip_metadata_api_check     = true
