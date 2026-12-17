@@ -1,5 +1,5 @@
 {
-  description = "home";
+  description = "home-infra";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-25.11";
