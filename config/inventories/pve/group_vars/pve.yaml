@@ -10,7 +10,7 @@ tailscale_pve_service: pve
 api_host: "{{ lookup('ansible.builtin.env', 'PROXMOX_URL') | urlsplit('hostname') }}"
 api_user: "{{ lookup('ansible.builtin.env', 'PROXMOX_USERNAME') }}"
 api_password: "{{ lookup('ansible.builtin.env', 'PROXMOX_PASSWORD') }}"
-cluster_name: homelab
+cluster_name: home
 cluster_node: pve01
 vm_templates_node: pve01
 bootstrap_vmid: 9000

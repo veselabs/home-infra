@@ -1,5 +1,5 @@
 {
-  description = "homelab-infra";
+  description = "home";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-25.11";
@@ -36,7 +36,7 @@
                 PROXMOX_VE_ENDPOINT = "op://veselabs/proxmox root pam/url";
                 PROXMOX_VE_PASSWORD = "op://veselabs/proxmox root pam/password";
                 PROXMOX_VE_USERNAME = "op://veselabs/proxmox root pam/username";
-                PVE_TAILNET_KEY = "op://veselabs/homelab pve tailnet key/password";
+                PVE_TAILNET_KEY = "op://veselabs/home pve tailnet key/password";
                 TAILSCALE_OAUTH_CLIENT_ID = "op://veselabs/tailscale oauth credentials/username";
                 TAILSCALE_OAUTH_CLIENT_SECRET = "op://veselabs/tailscale oauth credentials/credential";
                 TF_VAR_cloudflare_account_id = "op://veselabs/cloudflare api token/account_id";
